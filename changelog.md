@@ -1,5 +1,9 @@
 # Changelog
 
+## [26.4.1 - 3.2.6]
+
+* port: 26.4.1 Neoforge
+
 ## [26.3 Fabric - 3.2.6]
 
 * port: 26.3 Fabric
